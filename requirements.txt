@@ -1,0 +1,5 @@
+fastapi
+google-cloud-storage
+pydantic
+runpod
+uvicorn[standard]
